@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="The Firefly's Story: When Hands Begin to Glow">
+
+  <title>The Firefly's Story | Welcome</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100%;
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #1d160f;
+    }
+
+    /* =====================================
+       FULL-SCREEN OPENING
+    ===================================== */
+
+    .opening {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      text-align: center;
+    }
+
+    /* =====================================
+       FULL-SCREEN GIF
+    ===================================== */
+
+    .opening-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+    }
+
+    /* =====================================
+       DARK GRADIENT OVERLAY
+    ===================================== */
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+
+      background: linear-gradient(
+        to bottom,
+        rgba(20, 15, 10, 0.05) 0%,
+        rgba(20, 15, 10, 0.05) 40%,
+        rgba(20, 15, 10, 0.45) 70%,
+        rgba(20, 15, 10, 0.85) 100%
+      );
+    }
+
+    /* =====================================
+       BOTTOM INTRODUCTION CONTENT
+    ===================================== */
+
+    .opening-content {
+      position: relative;
+      z-index: 2;
+      width: 90%;
+      max-width: 850px;
+
+      padding: 30px 20px 75px;
+
+      color: #ffffff;
+
+      animation: fadeIn 2s ease both;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 4px;
+      color: #ffdc82;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .description {
+      max-width: 680px;
+      margin: 0 auto;
+
+      font-size: clamp(15px, 2vw, 19px);
+      line-height: 1.8;
+
+      color: #fff8e8;
+
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    /* =====================================
+       ENTER BUTTON
+    ===================================== */
+
+    .enter-btn {
+      display: inline-block;
+
+      margin-top: 28px;
+      padding: 16px 38px;
+
+      border-radius: 50px;
+
+      background: linear-gradient(
+        135deg,
+        #ffb74d,
+        #f4511e
+      );
+
+      color: #ffffff;
+
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+      letter-spacing: 1px;
+
+      box-shadow:
+        0 6px 25px rgba(244, 81, 30, 0.4);
+
+      transition: all 0.35s ease;
+    }
+
+    .enter-btn:hover {
+      transform: translateY(-6px) scale(1.05);
+
+      box-shadow:
+        0 10px 35px rgba(255, 183, 77, 0.5);
+    }
+
+    .enter-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* =====================================
+       BOTTOM FOOTER
+    ===================================== */
+
+    .bottom-text {
+      position: absolute;
+      bottom: 18px;
+      left: 0;
+      width: 100%;
+
+      z-index: 2;
+
+      text-align: center;
+
+      color: rgba(255, 248, 232, 0.8);
+
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    /* =====================================
+       ANIMATIONS
+    ===================================== */
+
+    @keyframes fadeIn {
+
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+    }
+
+    /* =====================================
+       MOBILE RESPONSIVENESS
+    ===================================== */
+
+    @media (max-width: 600px) {
+
+      .opening-content {
+        width: 95%;
+        padding: 20px 12px 65px;
+      }
+
+      .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 12px;
+      }
+
+      .description {
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .enter-btn {
+        padding: 14px 30px;
+        font-size: 14px;
+        margin-top: 22px;
+      }
+
+      .bottom-text {
+        font-size: 9px;
+        bottom: 12px;
+      }
+
+    }
+
+    /* =====================================
+       SMALL SCREEN HEIGHT
+    ===================================== */
+
+    @media (max-height: 500px) {
+
+      .opening-content {
+        padding-bottom: 55px;
+      }
+
+      .description {
+        font-size: 13px;
+      }
+
+      .enter-btn {
+        margin-top: 15px;
+        padding: 11px 28px;
+      }
+
+    }
+
+    /* =====================================
+       ACCESSIBILITY
+    ===================================== */
+
+    a:focus-visible {
+      outline: 3px solid #ffd45e;
+      outline-offset: 6px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main class="opening">
+
+    <!-- FULL-SCREEN BACKGROUND GIF -->
+
+    <img
+      src="Firefly-Openning-Video.gif"
+      alt=""
+      class="opening-video"
+      aria-hidden="true"
+    >
+
+    <!-- DARK OVERLAY -->
+
+    <div class="overlay"></div>
+
+    <!-- BOTTOM INTRODUCTION -->
+
+    <section class="opening-content">
+
+      <p class="eyebrow">
+        A VISUAL STORYTELLING EXPERIENCE
+      </p>
+
+      <p class="description">
+        Every hand has a story. Meet Alipat, a young Deaf firefly, and discover the power of signs and connection.
+      </p>
+
+      <a href="index.html" class="enter-btn">
+      ENTER THE STORY
+    </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <div class="bottom-text">
+       <p>
+      De La Salle–College of Saint Benilde · SDEAS
+      © 2026 The Firefly's Story · Inclusive Visual Storytelling
+    </p>
+    </div>
+
+  </main>
+
+</body>
+
+</html>
